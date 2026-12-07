@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+main {
+  background-color: #d09062;
+  width: 80%;
+  margin: 0 auto;
+}
+header {
+  background-color: #b48967;
+  width: 100%;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
+#logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid black;
+  object-fit: cover;
+}
+#menu {
+  background-color: #916936;
+  width: 50%;
+  margin: 10px auto;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  align-items: center;
+  padding: 4px;
+}
+
+/* style des sections */
+#kheops {
+  background-color: rgb(204, 160, 134);
+  height: 500px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  align-items: center;
+}
+#khephren {
+  background-color: rgb(226, 189, 143);
+  height: 500px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  align-items: center;
+}
+#djoser {
+  background-color: rgb(204, 174, 134);
+  height: 500px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  align-items: center;
+}
+#cont-h2-p {
+  /*background-color: lightpink;*/
+  width: 60%;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  align-items: center;
+}
+#cont-p {
+  /*background-color: lightgray;*/
+  width: 95%;
+  height: 60%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+}
+p {
+  text-indent: 30px;
+  /*background-color: yellow;*/
+  height: 50%;
+}
+/* style des images */
+.style-image {
+  width: 80%;
+}
+
+figure {
+  /*background-color: lightblue;*/
+  width: 50%;
+  text-align: center;
+}
+/* Style général du titre principal */
+h1 {
+  text-align: center;
+  font-family: "Georgia", serif;
+  color: #ffffff;
+  margin-top: 30px;
+  text-shadow: 4px 4px black;
+}
+
+footer {
+  background-color: #9b8266;
+  margin: 0 auto;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  text-align: center;
+}
+
+figcaption {
+  text-align: center;
+  font-weight: bold;
+}
+
+#cont-h3-p {
+  /*background-color: #fff;*/
+  text-align: center;
+}
+#cont-h3-p p {
+  text-indent: 0;
+}
+/*
+pour la maquette
+body {
+  transform: scale(0.5);
+  transform-origin: top center;
+}
+*/
